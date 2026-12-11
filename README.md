@@ -1,4 +1,3 @@
-```markdown
 # 🌾 Gilan Seasonal Agricultural Workforce Platform (SAWP)
 
 A cross-platform mobile application built with **Flutter** and **Dart** to connect seasonal agricultural workers with employers in Gilan province.
@@ -27,19 +26,13 @@ This project is currently in the UI/UX development phase, with backend and datab
 1. Clone this repository:
    ```bash
    git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd YOUR_REPO_NAME
-   ```
-3. Get dependencies:
-   ```bash
-   flutter pub get
-   ```
-4. Run the app (on Chrome or an emulator):
-   ```bash
-   flutter run -d chrome
-   ```
 
+2.Navigate to the project directory:
+cd YOUR_REPO_NAME
 
-```
+3.Get dependencies:
+flutter pub get
+
+4.Run the app (on Chrome or an emulator):
+flutter run -d chrome
+
